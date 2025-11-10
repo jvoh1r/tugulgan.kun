@@ -1,0 +1,22 @@
+body{
+    text-align: center;
+}
+.d{
+    background-color: lch(42.45% 123.71 312.85);
+    width: 330px;
+    display: inline-block;
+    border: 1px solid;
+    margin-top: 50px;
+    padding-bottom: 15px;
+    padding-top: 15px;
+}
+#message{
+    padding-left: 8px;
+    padding-right: 8px;
+    display: inline-block;
+    background-color: rgb(255, 0, 0);
+    color: hsl(276, 96%, 51%);
+}
+#year{
+    width: 50px;
+}
